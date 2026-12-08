@@ -1504,3 +1504,111 @@ AI画质增强	AI Picture Quality Enhancement
 按 @ 前往	Press @ to go
 可至“设置>通用”管理	Manage in Settings > General
 按 @ 去量身高	Press @ to measure height
+# Added from RS20 missing.txt
+游戏增强	Game boost
+任意门	Anywhere Door
+自适应	Adaptive
+在线/本地视频	Online / local video
+浅色	Light
+校正增强	Enhanced correction
+手动校正	Manual correction
+HDMI 2设置	HDMI 2 settings
+至臻120Hz Beta	Ultimate 120Hz (Beta)
+大团	Off
+受置	Settings
+已達按	Connected
+Y灵动培面	Dynamic wall
+根据环境光自动调整画面亮度和对	Auto brightness and
+比度	contrast from room light
+当画面暗部场景较多时,动态调整	In dark scenes, adjusts
+画面对比度,提升暗部细节表现	contrast for shadow detail
+解决播放特定帧视频时,不均匀补帧导致的	Fixes judder from uneven
+画面抖动问题	frame interpolation
+观影画面过渡更加顺滑,开启后将降低分辨	Smoother motion, but lower
+率,如需低延迟请使用游戏模式-高帧率模	resolution. For low latency use
+根据日出日落时间启动切换白昼、暗夜主	Light / dark theme follows
+题;此功能需要连接网络	sunrise and sunset (needs network)
+画面校正时,自动对齐幕布边缘,	Aligns to screen edges;
+需先确保投影画面超出幕布四边	picture must overlap all 4 sides
+优化HDMI外接游戏设备的体验:更低延	HDMI gaming: lower latency,
+迟、专用游戏图像,并提供更多游戏工具	game picture mode and tools
+%1$s年%2$s月%3$s日·星期一	Mon %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日·星期二	Tue %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日·星期三	Wed %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日·星期四	Thu %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日·星期五	Fri %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日·星期六	Sat %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日·星期日	Sun %3$s/%2$s/%1$s
+关屏	Screen off
+关机	Power off
+重启	Restart
+定时关机	Sleep timer
+正在重启	Restarting
+关机 %1$ss	Off in %1$ss
+将持续根据环境条件,自动调整画	Keeps adjusting the picture to
+智能匹配投影墙面颜色,以达到最	Matches colour to your wall
+佳色彩效果	for the best picture
+按OK切换功能	OK: switch function
+按左右缩放	Left / right: zoom
+数码缩放	Digital zoom
+光学移轴	Optical lens shift
+按方向键位移	Arrows: move picture
+光学变焦与移轴小Oz	Optical zoom & lens shift
+回面自动定位	Auto picture positioning
+Y灵动增面	Dynamic wall
+一運画面役止	One-click picture correction
+于动佛杉仪止	Manual keystone
+背授	Rear projection
+授彩方式	Projection mode
+X对冻	Focus
+模式	Mode
+风格	Style
+首页	Home
+历史	History
+0历史	History
+观看历史	Watch history
+暂无观看历史	No watch history
+为你推荐	For you
+电视剧	TV series
+综艺	Variety
+动漫	Anime
+免费	Free
+限免	Free for now
+5文件	Files
+收藏	Favourite
+已收藏	Favourited
+全%1$s集	%1$s episodes
+更新至%1$s集	Up to ep. %1$s
+按自键或长按键进行更多操作	Menu or long press: more options
+按目键或长接键进行更多操作	Menu or long press: more options
+选择文件类型	Choose file type
+文本	Text
+音频	Audio
+视频	Video
+图片	Image
+打开方式	Open with
+证书安装程序	Certificate installer
+HTML 查看程序	HTML viewer
+软件包安装程序	Package installer
+酷狗音乐极米定制版	KuGou Music (XGIMI)
+本地播放器	Local player
+仅此一次	Just once
+始终	Always
+正在准备安装应用	Preparing to install
+该应用安装来源未经极米认证，可能存在兼容性问题，建议安装应用市场中的认证应用	Not certified by XGIMI and may not be compatible. Apps from the app store are recommended
+正在安装"%1$s"	Installing "%1$s"
+"%1$s"安装完成	"%1$s" installed
+%1$s年%2$s月%3$s日星期一	Mon %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日·:星期一	Mon %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日星期二	Tue %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日·:星期二	Tue %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日星期三	Wed %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日·:星期三	Wed %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日星期四	Thu %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日·:星期四	Thu %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日星期五	Fri %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日·:星期五	Fri %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日星期六	Sat %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日·:星期六	Sat %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日星期日	Sun %3$s/%2$s/%1$s
+%1$s年%2$s月%3$s日·:星期日	Sun %3$s/%2$s/%1$s

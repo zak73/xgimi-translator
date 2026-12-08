@@ -33,6 +33,28 @@ final class Journal {
         }
     }
 
+    private static java.util.HashSet<String> missingSeen;
+
+    /** Keeps each untranslated Chinese string once, in files/missing.txt. */
+    static synchronized void missing(String text) {
+        if (file == null) return;
+        File out = new File(file.getParentFile(), "missing.txt");
+        try {
+            if (missingSeen == null) {
+                missingSeen = new java.util.HashSet<>();
+                if (out.exists()) {
+                    missingSeen.addAll(java.nio.file.Files.readAllLines(out.toPath(), StandardCharsets.UTF_8));
+                }
+            }
+            String line = text.replace('\n', ' ').replace('\r', ' ').replace('\t', ' ').trim();
+            if (line.isEmpty() || !missingSeen.add(line)) return;
+            try (FileOutputStream o = new FileOutputStream(out, true)) {
+                o.write((line + "\n").getBytes(StandardCharsets.UTF_8));
+            }
+        } catch (Exception ignored) {
+        }
+    }
+
     static synchronized void log(String msg) {
         if (file == null) return;
         try (FileOutputStream out = new FileOutputStream(file, true)) {

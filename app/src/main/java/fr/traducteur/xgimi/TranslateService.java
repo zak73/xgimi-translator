@@ -439,6 +439,7 @@ public class TranslateService extends AccessibilityService
         if (text != null && Dictionary.hasChinese(text)) {
             chineseSeen[0]++;
             String fr = dict.translate(text);
+            if (fr == null) Journal.missing(text.toString());
             if (fr != null) {
                 Rect r = new Rect();
                 n.getBoundsInScreen(r);
@@ -687,6 +688,7 @@ public class TranslateService extends AccessibilityService
                     continue;
                 }
                 String fr = dict.translateFuzzy(s);
+                if (fr == null) Journal.missing(s);
                 if (nLines <= 40) seen.append("\n      « ").append(s).append(" » -> ").append(fr == null ? "?" : fr);
                 if (fr != null) {
                     labels.add(ocrLabel(bmp, box, fr, sx, sy));

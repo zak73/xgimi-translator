@@ -256,12 +256,21 @@ public final class Dictionary {
     private ArrayList<String> fuzzyKeys;
     private ArrayList<String> fuzzyCores;
 
+    /** Characters the OCR confuses on this screen; applied to dictionary and screen text alike. */
+    private static final String MISREAD = "摸樓橡僚团團棱枝没設給给堤朴喔嗓間间題視頻辦黒増裝葆较変";
+    private static final String MEANT   = "模模像像闭闭校校设设络络提补噪噪问问题视频辨黑增装保校变";
+
+    private static char unconfuse(char c) {
+        int i = MISREAD.indexOf(c);
+        return i < 0 ? c : MEANT.charAt(i);
+    }
+
     /** Garde seulement chinois, lettres et chiffres (l'OCR ajoute souvent des symboles parasites). */
     static String core(String s) {
         StringBuilder b = new StringBuilder(s.length());
         for (int i = 0; i < s.length(); i++) {
             char c = s.charAt(i);
-            if (Character.isLetterOrDigit(c)) b.append(c);
+            if (Character.isLetterOrDigit(c)) b.append(unconfuse(c));
         }
         return b.toString();
     }
